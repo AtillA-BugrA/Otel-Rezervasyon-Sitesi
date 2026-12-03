@@ -1,2 +1,2 @@
 İlk hafta github'daki acemiliğimden dolayı ilk haftanın kodlarını ve README.txt dosyasını klasör oluşturmadan main'de oluşturdum.
-Proje hakkındaki bilgiler readme.txt dosyasında yazmakta, ilk haftanın videosunun linkinin bulunduğu README.txt ve ilk haftanın kodları mainde bulunmaktadır.
+Proje hakkındaki bilgiler README.md dosyasında yazmakta, ilk haftanın videosunun linkinin bulunduğu README.txt ve ilk haftanın kodları mainde bulunmaktadır.
