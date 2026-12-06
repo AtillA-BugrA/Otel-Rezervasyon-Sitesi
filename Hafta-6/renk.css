@@ -1,0 +1,453 @@
+
+body{
+    background-image: url(shutterstock-beach-holiday_Main.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #F3F2EB;
+}
+header{
+    display: flex;    
+    align-items:center;
+    background-color: #0B3B5B;
+    padding: 10px;
+}
+header h4{
+    padding: 5xp 5xp;
+    color: #F3F2EB;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, cursive;
+    font-size: xx-small;
+    padding: 10px;
+}
+header h1{
+    color: #F3F2EB;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: xx-large;
+    padding: 10px;
+}
+nav ul{
+    list-style-type: none;
+    background-color: #0B3B5B;
+    padding: 0px;
+    margin: 0px;
+    overflow:hidden;
+}
+nav{
+    margin-left: auto;
+}
+nav a{
+    color: aliceblue;
+    text-decoration: none;
+    padding: 15px 15px;
+    display: block;
+    text-align:center;
+
+}
+nav li{
+    float: left;
+}
+.login{
+    background-color: #0B3B5B;
+    text-decoration: none;
+    color: aliceblue;
+    padding: 15px 15px;
+    text-align:right;
+    display: flex;
+    align-items: center;
+}
+.navbar a:hover{
+    border-bottom: ridge;
+    border-radius: 15px;
+    transition: 0.5s;
+}
+footer{
+    text-align: center;
+    color: #585858;
+}
+/*-----------------*/
+main{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, cursive;
+    padding: 10px;
+    margin: 10px;
+}
+main h1{
+    text-shadow: 0.5px 0.5px;
+}
+p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, cursive;
+    font-size: large;
+    font-style: italic;
+}
+.form{
+    border-style: ridge;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.baslık{
+    margin: 10px;
+    font-style:inherit;
+}
+
+.Kaydet{
+    margin: 20px;
+}
+#img1{
+    float: right;
+    margin-right: 50px;
+    margin-top: 20px;
+}
+#login{
+    background-color: #E6E6E0;
+    margin-top: 100px;
+    margin-left: 600px;
+    margin-right: 600px;
+}
+
+.sec{
+    text-shadow: 0.5px 0.5px;
+}
+.tus{
+    text-decoration: none;
+    border-radius: 15px;
+    border-color: #0B3B5B;
+    border-width: 2px;
+}
+.tus:hover{
+    background-color:#5a59577f;
+}
+.Kayit{
+    text-decoration: none;
+    color: #ee2d0b7f;
+}
+.tık{
+    text-decoration: none;
+    color: #2e0802c3;
+}
+/*-----Otel Kartları-----*/
+.oteller-listesi{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 25px;
+}
+.otel-kartı {
+    display: block;
+    background-color: aliceblue;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid black;
+    text-decoration: none;
+    color: inherit;
+}
+.otel-kartı:hover{
+    background-color: rgb(179, 178, 171);
+    border-color:#0B3B5B;
+    transform: translateY(-8px);
+    transition: 0.3s;
+    box-shadow: 0 5px 8px;
+}
+.otel-bilgi{
+    padding: 15px;
+}
+
+.otel-resim{
+    height: 200px;
+    width: 500px;
+}
+
+/*-----Hakkımızda-----*/
+.v-m{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    padding: 5px;
+
+}
+
+.bb{
+    background-color: aliceblue;
+    border-radius: 15px;
+    padding: 15px;
+    border: 2px solid;
+    border-color: #0B3B5B;
+}
+.ozellik{
+    display: block;
+    background-color: #e8d289;
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 15px;
+    border: 2px solid;
+    border-color: #0B3B5B;
+}
+/*------Rezervasyon------*/
+.rezervasyon-sayfasi{
+    display:grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.ekstra_hizmetler{
+    display: flex;
+    flex-direction: column;
+    grid-column: span 2;
+}
+.rezervasyon{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    background-color:#F3F2EB;
+    gap: 15px;
+}
+.rezervasyon-bilgileri{
+    display: block;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: aliceblue;
+}
+
+.iletisim-bilgileri{
+    display: block;
+    background-color: aliceblue;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    grid-column: span 2;
+}
+
+.secenek{
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    width: 150px;
+}
+#kisi-bar{
+    width: 70%;
+}
+.bar{
+   width: 80%;
+}
+.mesaj{
+    grid-column: span 2;
+    text-align: center;
+    font-weight: bold;
+}
+.hata{
+    color: #c0392b;
+}
+.basarili{
+    color:#0B3B5B;
+}
+#oda-kutusu{
+    grid-column: span 2;
+}
+
+.button1{
+   border: 2px solid black;
+   border-radius: 10px;
+   background-color: #0B3B5B;
+   width: 100%;
+   height: 50px;
+   grid-column: span 2;
+   color: #F3F2EB;
+}
+
+.ozet-karti{
+    display: block;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: aliceblue;
+    overflow: hidden;
+}
+
+.ozet-karti h2{
+    background-color: #0B3B5B;
+    margin: 0px;
+    padding: 10px;
+    color: #F3F2EB;
+    margin-bottom: 20px;
+}
+
+.ozet-satir{
+    display: flex;
+    justify-content: space-between;
+    font-size: large;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+/*----------Karanık Mod----------*/
+body.karanlik {
+    background-image: url(photo-1608319461374-1e81ac7fbbc6.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    color: #E6E6E0;
+    transition: 0.3s;
+}
+body.karanlik header,
+body.karanlik nav ul,
+body.karanlik .login {
+    background-color: #0A2236;
+    transition: 0.3s;
+}
+body.karanlik .otel-kartı,
+body.karanlik .rezervasyon-bilgileri,
+body.karanlik .iletisim-bilgileri,
+body.karanlik .ozet-karti,
+body.karanlik .bb, body.karanlik #login{
+    background-color: #1E2A35;
+    border-color: #3A4A58;
+    transition: 0.3s;
+}
+body.karanlik .rezervasyon {
+    background-color: #121A21;
+    transition: 0.3s;
+}
+body.karanlik .tık, body.karanlik .Kayit {
+    color: #F2B84B;
+    transition: 0.3s;
+}
+body.karanlik .ozellik{
+    color: #c0392b;
+    transition: 0.3s;
+}
+
+.drk{
+    margin-left: auto;
+}
+
+.gizli{
+    display: none;
+}
+
+
+/*----------Filtre Alanı----------*/
+.filtre-alani{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: aliceblue;
+    border: 2px solid #0B3B5B;
+    border-radius: 15px;
+    padding: 15px 25px;
+    margin: 10px 25px;
+}
+.filtre-alani h3{
+    margin: 0;
+    color: #0B3B5B;
+}
+#sehir-sec{
+    border: 2px solid #0B3B5B;
+    border-radius: 10px;
+    padding: 10px;
+    width: 200px;
+    font-size: medium;
+    background-color: white;
+    cursor: pointer;
+}
+#filtre-butonu{
+    border: none;
+    border-radius: 10px;
+    background-color: #0B3B5B;
+    color: #F3F2EB;
+    padding: 11px 30px;
+    font-size: medium;
+}
+#filtre-butonu:hover{
+    background-color: #1a5a85;
+    transition: 0.3s;
+}
+body.karanlik .filtre-alani{
+    background-color: #1E2A35;
+    border-color: #3A4A58;
+}
+body.karanlik .filtre-alani h3{
+    color: #E6E6E0;
+}
+
+/*----------Ana Sayfa----------*/
+.kapak{
+    background-color: rgba(11, 59, 91, 0.55);
+    border-radius: 15px;
+    padding: 70px 30px;
+    text-align: center;
+    color: #F3F2EB;
+}
+.kapak h1{
+    font-size: 40px;
+    margin-top: 0;
+}
+.arama-kutusu{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 15px;
+    background-color: aliceblue;
+    color: #0B3B5B;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 30px auto 0;
+    max-width: 900px;
+    text-align: left;
+}
+.arama-alan{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 130px;
+    gap: 5px;
+    font-weight: bold;
+}
+.arama-alan select,
+.arama-alan input{
+    width: 100%;
+    box-sizing: border-box;
+    border: 2px solid #0B3B5B;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: medium;
+}
+.arama-buton{
+    background-color: #0B3B5B;
+    color: #F3F2EB;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+.arama-buton:hover{
+    background-color: #1a5a85;
+    transition: 0.3s;
+}
+body.karanlik .arama-kutusu{
+    background-color: #1E2A35;
+    color: #E6E6E0;
+}
+.ana-bolum{
+    clear: both;
+    padding-top: 30px;
+}
+.ana-bolum h2{
+    text-align: center;
+}
+.ana-ozellikler{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 0 25px;
+}
+.ana-ozellikler .bb{
+    text-align: center;
+}
+.ana-orta{
+    text-align: center;
+}
+
+.as-baslik{
+    color: #E6E6E0;
+}

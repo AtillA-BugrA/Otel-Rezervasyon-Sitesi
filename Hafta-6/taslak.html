@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>booking</title>
+    <link rel="stylesheet" href="renk.css">
+    <script src="karanlik.js" defer></script>
+</head>
+<body id="body">
+  
+    <header>
+        <a href="taslak.html"><img src="Screenshot 2026-10-23 210937.png" alt="Rotiva Logo" lenght="100" width="100"></a>
+        <h4><i>Her Yolculuğa Doğru Konaklama...</i></h4>
+        <nav class="navbar">
+            <ul>
+                <li><a href="taslak.html">Ana Sayfa</a></li>
+                <li><a href="oteller.html">Oteller</a></li>
+                <li><a href="lokasyonlar.html">Lokasyonlar</a></li>
+                <li><a href="hakkımızda.html">Hakkımızda</a></li>
+                <li><a href="sikayet.html">Şikayet</a></li>
+            </ul>
+        </nav>
+        <button  id="dark"><img src="dark_mode_91dp_1F1F1F_FILL0_wght400_GRAD0_opsz48.png" width="25" height="25"></button>
+        <a href="login.html" class="login"><img src="152533.png" alt="login" width="50" height="50"></a>
+    </header>
+    <main>
+        <!-- Kapak (arka planda fotoğraf) -->
+        <section class="kapak">
+            <h1>Bir Sonraki Konaklamanızı Keşfedin</h1>
+            <p>Türkiye'nin dört bir yanında size özel konaklama hizmetleri Rotiva'da</p>
+
+            <!-- Arama kutusu (şimdilik sadece görüntü) -->
+            <div class="arama-kutusu">
+                <div class="arama-alan">
+                    <label>Şehir</label>
+                    <select>
+                        <option>Tüm Şehirler</option>
+                        <option>İstanbul</option>
+                        <option>Antalya</option>
+                        <option>İzmir</option>
+                        <option>Fethiye</option>
+                    </select>
+                </div>
+                <div class="arama-alan">
+                    <label>Giriş Tarihi</label>
+                    <input type="date">
+                </div>
+                <div class="arama-alan">
+                    <label>Çıkış Tarihi</label>
+                    <input type="date">
+                </div>
+                <div class="arama-alan">
+                    <label>Kişi</label>
+                    <input type="number" value="2" min="1">
+                </div>
+                <a href="oteller.html" class="arama-buton">Otel Ara</a>
+            </div>
+        </section>
+
+        <!-- Neden Rotiva -->
+        <section class="ana-bolum">
+            <h2 class="as-baslik">Neden Rotiva?</h2>
+            <div class="ana-ozellikler">
+                <div class="bb">
+                    <h3>💰 Uygun Fiyat</h3>
+                    <p>Her bütçeye uygun otelleri tek bir yerde karşılaştırın.</p>
+                </div>
+                <div class="bb">
+                    <h3>⚡ Kolay Rezervasyon</h3>
+                    <p>Birkaç tıklamayla rezervasyonunuzu oluşturun, toplam fiyatı anında görün.</p>
+                </div>
+                <div class="bb">
+                    <h3>📍 Birçok Şehir</h3>
+                    <p>İstanbul'dan Fethiye'ye Türkiye'nin en güzel şehirlerinde konaklama.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popüler Oteller -->
+        <section class="ana-bolum">
+            <h2 class="as-baslik">Popüler Oteller</h2>
+            <div class="oteller-listesi">
+                <a href="oteller.html" class="otel-kartı">
+                    <img src="574373976.jpg" class="otel-resim">
+                    <div class="otel-bilgi">
+                        <h3>Bosphorus Palace</h3>
+                        <p>İstanbul · ★★★★★</p>
+                        <h3>4.500 TL / Gece</h3>
+                    </div>
+                </a>
+                <a href="oteller.html" class="otel-kartı">
+                    <img src="ilica-otel-spa-thermal.jpg" class="otel-resim">
+                    <div class="otel-bilgi">
+                        <h3>Lara Resort</h3>
+                        <p>Antalya · ★★★★</p>
+                        <h3>5.200 TL / Gece</h3>
+                    </div>
+                </a>
+                <a href="oteller.html" class="otel-kartı">
+                    <img src="a4d90038.webp" class="otel-resim">
+                    <div class="otel-bilgi">
+                        <h3>Aegean Blue</h3>
+                        <p>İzmir · ★★★★★</p>
+                        <h3>3.400 TL / Gece</h3>
+                    </div>
+                </a>
+            </div>
+            <p class="ana-orta"><a class="tık" href="oteller.html">Tüm otelleri gör →</a></p>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Rotiva</p>
+    </footer>
+</body>
+
+
+
+
+
+
+
+</html>
